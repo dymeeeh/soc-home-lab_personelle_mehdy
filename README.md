@@ -77,4 +77,4 @@ SIEM Splunk · SPL · virtualisation (VirtualBox) · administration Linux · ré
 
 ## Auteur
 
-Mehdi Bouahouze — BUT Réseaux et Télécommunications, parcours Cybersécurité (IUT de Roanne)
+Mehdi Bouaouz — BUT Réseaux et Télécommunications, parcours Cybersécurité (IUT de Roanne)
